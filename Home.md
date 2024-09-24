@@ -27,18 +27,20 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
       <img src="" width="200" style="max-width: 100%; height: auto;">
       <br />Miles ZhengFerrari<br>(<a href="mailto:mylozf@gmail.com">mylozf@gmail.comu</a>)<br />Team Leader & Developer
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="" width="200" style="max-width: 100%; height: auto;">
-      <br />Nuvorish Paul<br>(<a href="mailto:nuvorish712@gmail.com">nuvorish712@gmail.com</a>)<br />Developer
-    </td>
-    <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://live.staticflickr.com/65535/54018829676_ddefe36d33_h.jpg" width="200" style="max-width: 100%; height: auto;">
-      <br />Raj Rahul Parekh<br>(<a href="mailto:parekhraj575@gmail.com">parekhraj575@gmail.com</a>)<br />Developer
-    </td>
-    <td align="center" valign="center" style="padding: 10px;">
-      <img src="" width="200" style="max-width: 100%; height: auto;">
-      <br />Santhosh Charudatta<br>(<a href="mailto:santhu.srujan14@gmail.com">santhu.srujan14@gmail.com</a>)<br />Developer
-    </td>
+        <img src="" width="200" style="max-width: 100%; height: auto;">
+        <br />Nuvorish Paul<br>(<a href="mailto:nuvorish712@gmail.com">nuvorish712@gmail.com</a>)<br />Developer
+      </td>
+      <td align="center" valign="center" style="padding: 10px;">
+        <img src="https://live.staticflickr.com/65535/54018829676_ddefe36d33_h.jpg" width="200" style="max-width: 100%; height: auto;">
+        <br />Raj Rahul Parekh<br>(<a href="mailto:parekhraj575@gmail.com">parekhraj575@gmail.com</a>)<br />Developer
+      </td>
+      <td align="center" valign="center" style="padding: 10px;">
+        <img src="" width="200" style="max-width: 100%; height: auto;">
+        <br />Santhosh Charudatta<br>(<a href="mailto:santhu.srujan14@gmail.com">santhu.srujan14@gmail.com</a>)<br />Developer
+      </td>
   </tr>
 </table>
 
