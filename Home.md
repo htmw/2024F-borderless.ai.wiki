@@ -24,13 +24,13 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
       <br />Matt Borkowski<br>(<a href="mailto:matthew.p.borkowski@gmail">matthew.p.borkowski@gmail.com</a>)<br />Scrum Master & Developer
     </td> 
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="" width="200" style="max-width: 100%; height: auto;">
+      <img src="https://live.staticflickr.com/65535/54019198919_7dfe14acac_h.jpg" width="200" style="max-width: 100%; height: auto;">
       <br />Miles ZhengFerrari<br>(<a href="mailto:mylozf@gmail.com">mylozf@gmail.comu</a>)<br />Team Leader & Developer
     </td>
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
-        <img src="" width="200" style="max-width: 100%; height: auto;">
+        <img src="https://live.staticflickr.com/65535/54018867706_ab5389bb88_m.jpg" width="200" style="max-width: 100%; height: auto;">
         <br />Nuvorish Paul<br>(<a href="mailto:nuvorish712@gmail.com">nuvorish712@gmail.com</a>)<br />Developer
       </td>
       <td align="center" valign="center" style="padding: 10px;">
@@ -38,7 +38,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
         <br />Raj Rahul Parekh<br>(<a href="mailto:parekhraj575@gmail.com">parekhraj575@gmail.com</a>)<br />Developer
       </td>
       <td align="center" valign="center" style="padding: 10px;">
-        <img src="" width="200" style="max-width: 100%; height: auto;">
+        <img src="https://live.staticflickr.com/65535/54019304885_8c7345f502_h.jpg" width="200" style="max-width: 100%; height: auto;">
         <br />Santhosh Charudatta<br>(<a href="mailto:santhu.srujan14@gmail.com">santhu.srujan14@gmail.com</a>)<br />Developer
       </td>
   </tr>
