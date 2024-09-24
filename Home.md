@@ -54,18 +54,18 @@ Update to follow
 ## Presentations
   Sprint 0
   <ul>
-    <li>(https://www.youtube.com/watch?v=t8DArffMdTI) Watch Sprint 0 Presentation </li>
-    <li>(https://pdfupload.io/docs/96ab5833) Powerpoint Slides</li>
+    <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI"> Watch Sprint 0 Presentation </a></li>
+    <li><a href="https://pdfupload.io/docs/96ab5833"> Powerpoint Slides>/a></li>
 
 # Technologies and Tools
 
 ## Sprint Planning
 
-(https://www.youtube.com/watch?v=CBP_OyXzHbw) Sprint 1 Planning Video
+<a href="https://www.youtube.com/watch?v=CBP_OyXzHbw"> Sprint 1 Planning Video</a>
 
 ## Retrospectives
 
-(https://www.youtube.com/watch?v=JIua3HTOoYA) Retrospective for Spring 0
+<a href="https://www.youtube.com/watch?v=JIua3HTOoYA"> Retrospective for Spring 0</a>
 
 ## Programming Languages & Frameworks
 
@@ -95,4 +95,4 @@ Update to follow
 
 ## Team Working Agreement
 
-(https://jade-lynna-6.tiiny.site/) Link to PDF
+<a href="https://jade-lynna-6.tiiny.site/">Link to PDF</a>
