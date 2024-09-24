@@ -89,7 +89,7 @@ Update to follow
 # Final Deliverables
 
 ## Design and Proposal Process Recordings
-1. [Our Youtube Channel](https://www.youtube.com/@Borderless.AI) | [Download Video](#)
+1. [Our Youtube Channel](https://www.youtube.com/@Borderless.AI-Project) | [Download Video](#)
 
 ## Documentation
 
