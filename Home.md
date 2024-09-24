@@ -56,6 +56,7 @@ Update to follow
   <ul>
     <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI"> Watch Sprint 0 Presentation </a></li>
     <li><a href="https://pdfupload.io/docs/96ab5833"> Powerpoint Slides</a></li>
+</ul>
 
 # Technologies and Tools
 
