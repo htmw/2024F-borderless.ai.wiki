@@ -87,7 +87,7 @@ Update to follow
 # Final Deliverables
 
 ## Application Demo
-1. [Watch Demo Video](https://www.youtube.com/watch?v=example) | [Download Video](#)
+1. [Our Youtube Channel](https://www.youtube.com/@Borderless.AI) | [Download Video](#)
 
 ## Documentation
 
