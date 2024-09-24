@@ -4,14 +4,13 @@
 
 ***
 
-# Project Overview
+# Project Description
 
 This AI Immigration Advisor project aims to provide quick and reliable answers to frequently asked questions about immigration processes, particularly for foreign students looking to study in the United States. Utilizing a customized, fine-tuned version of GPT-2, the system is designed to generate helpful responses based on a comprehensive corpus of immigration-related documents, guides, and real-world cases.
 
 - **Goal:** Reduce the time and complexity involved in understanding US immigration requirements for students.
 - **Target Users:** International students, US university admissions offices, and immigration lawyers.
   
-[Project Overview as PDF](#) | [Project Overview as Word Document](#)
 
 ***
 
@@ -52,7 +51,21 @@ Update to follow
 
 ***
 
+## Presentations
+  Sprint 0
+  <ul>
+    <li>(https://www.youtube.com/watch?v=t8DArffMdTI) Watch Sprint 0 Presentation </li>
+    <li>(https://pdfupload.io/docs/96ab5833) Powerpoint Slides</li>
+
 # Technologies and Tools
+
+## Sprint Planning
+
+(https://www.youtube.com/watch?v=CBP_OyXzHbw) Sprint 1 Planning Video
+
+## Retrospectives
+
+(https://www.youtube.com/watch?v=JIua3HTOoYA) Retrospective for Spring 0
 
 ## Programming Languages & Frameworks
 
@@ -80,21 +93,6 @@ Update to follow
   </tr>
 </table>
 
-## Databases
+## Team Working Agreement
 
-Update to follow
-
-***
-
-# Final Deliverables
-
-## Design and Proposal Process Recordings
-1. [Our Youtube Channel](https://www.youtube.com/@Borderless.AI-Project) | [Download Video](#)
-
-## Documentation
-
-- [Documentation to follow](#)
-
-## Source Code
-- [Frontend Repository](#)
-- [Backend Repository](#)
+(https://jade-lynna-6.tiiny.site/) Link to PDF
