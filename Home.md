@@ -1,6 +1,6 @@
 # AI-Powered Immigration Help - Project Documentation
 
-<img src="images/Immigration-Help-Logo.png" width="200" height="200"><br>
+<img src="https://yt3.googleusercontent.com/8JSSphxtCZf5f0_-uxS4c3coRg0mCiwKTXy2_kwWZ2PTtID2BOaAAN4JrWYBXWk4b4MhRo1Vkqk=s160-c-k-c0x00ffffff-no-rj" width="200" height="200"><br>
 
 ***
 
