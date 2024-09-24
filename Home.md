@@ -86,14 +86,12 @@ Update to follow
 
 # Final Deliverables
 
-## Application Demo
+## Design and Proposal Process Recordings
 1. [Our Youtube Channel](https://www.youtube.com/@Borderless.AI) | [Download Video](#)
 
 ## Documentation
 
-- [Installation Manual as PDF](#)
-- [User Manual as PDF](#)
-- [Technical Paper as PDF](#)
+- [Documentation to follow](#)
 
 ## Source Code
 - [Frontend Repository](#)
