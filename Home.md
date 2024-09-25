@@ -1,4 +1,4 @@
-# AI-Powered Immigration Help - Project Documentation
+# AI-Powered Immigration Advisor - Project Documentation
 
 <img src="https://yt3.googleusercontent.com/8JSSphxtCZf5f0_-uxS4c3coRg0mCiwKTXy2_kwWZ2PTtID2BOaAAN4JrWYBXWk4b4MhRo1Vkqk=s160-c-k-c0x00ffffff-no-rj" width="200" height="200"><br>
 
@@ -54,19 +54,18 @@ Update to follow
 ## Presentations
   Sprint 0
   <ul>
-    <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI"> Watch Sprint 0 Presentation </a></li>
-    <li><a href="https://pdfupload.io/docs/96ab5833"> Powerpoint Slides</a></li>
-</ul>
-
-# Technologies and Tools
+    <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI">Watch Sprint 0 Presentation </a></li>
+    <li><a href="https://pdfupload.io/docs/96ab5833"> Download PDF</a> | <a href="https://www.dropbox.com/scl/fi/n8g25b7lkbi7eeyixnxno/BorderlessAIBorderlessAISprint-0.pptx?rlkey=ypbgatwgt3xf6pbxvu4bj0gmv&st=9hfg6hyc&dl=0">Download PPT slides</a></li>
+    </li>
+  </ul>
 
 ## Sprint Planning
 
-<a href="https://www.youtube.com/watch?v=CBP_OyXzHbw"> Sprint 1 Planning Video</a>
+<a href="https://www.youtube.com/watch?v=CBP_OyXzHbw">Watch Sprint 1 Planning Video</a> | <a href="https://www.dropbox.com/scl/fi/d7m4i5itv217fr2tmh1m8/Sprint-1-Planning.mp4?rlkey=skstup29l6vtd22o1c6los8vi&st=liyoa33t&dl=0">Download Video</a>
 
 ## Retrospectives
 
-<a href="https://www.youtube.com/watch?v=JIua3HTOoYA"> Retrospective for Spring 0</a>
+<a href="https://www.youtube.com/watch?v=JIua3HTOoYA">Watch Retrospective Video for Sprint 0</a> | <a href="https://www.dropbox.com/scl/fi/95q1g4m6ger10mhwuvii5/BorderlessAISprint-0-Retrospective.mp4?rlkey=mx1q37vgbxxess4ndsxgo9kv0&st=nzs1p8jg&dl=0">Download Video</a>
 
 ## Programming Languages & Frameworks
 
@@ -96,4 +95,4 @@ Update to follow
 
 ## Team Working Agreement
 
-<a href="https://jade-lynna-6.tiiny.site/">Link to PDF</a>
+<a href="https://jade-lynna-6.tiiny.site/">Link to PDF</a> | <a href="https://jumpshare.com/s/q2JJcOqHF7OHlQ5j7Aof">Download Word Document</a>
