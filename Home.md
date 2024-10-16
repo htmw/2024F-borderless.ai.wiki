@@ -54,18 +54,18 @@ Update to follow
 ## Presentations
   Sprint 0
   <ul>
-    <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI">Watch Sprint 0 Presentation </a></li>
+    <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI">Watch Sprint 0 Presentation</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Recordings/Sprint%200%20Recordings/BorderlessAISprint%200%20Presentation.mp4">Download Video</a></li>
     <li><a href="https://pdfupload.io/docs/96ab5833"> Download PDF</a> | <a href="https://www.dropbox.com/scl/fi/n8g25b7lkbi7eeyixnxno/BorderlessAIBorderlessAISprint-0.pptx?rlkey=ypbgatwgt3xf6pbxvu4bj0gmv&st=9hfg6hyc&dl=0">Download PPT slides</a></li>
     </li>
   </ul>
 
 ## Sprint Planning
 
-<a href="https://www.youtube.com/watch?v=CBP_OyXzHbw">Watch Sprint 1 Planning Video</a> | <a href="https://www.dropbox.com/scl/fi/d7m4i5itv217fr2tmh1m8/Sprint-1-Planning.mp4?rlkey=skstup29l6vtd22o1c6los8vi&st=liyoa33t&dl=0">Download Video</a>
+<a href="https://www.youtube.com/watch?v=CBP_OyXzHbw">Watch Sprint 1 Planning Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Recordings/Sprint%200%20Recordings/Sprint%201%20Planning.mp4">Download Video</a>
 
 ## Retrospectives
 
-<a href="https://www.youtube.com/watch?v=JIua3HTOoYA">Watch Retrospective Video for Sprint 0</a> | <a href="https://www.dropbox.com/scl/fi/95q1g4m6ger10mhwuvii5/BorderlessAISprint-0-Retrospective.mp4?rlkey=mx1q37vgbxxess4ndsxgo9kv0&st=nzs1p8jg&dl=0">Download Video</a>
+<a href="https://www.youtube.com/watch?v=JIua3HTOoYA">Watch Retrospective Video for Sprint 0</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Recordings/Sprint%200%20Recordings/BorderlessAISprint%200%20Retrospective.mp4">Download Video</a>
 
 ## Programming Languages & Frameworks
 
