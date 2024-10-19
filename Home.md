@@ -61,11 +61,11 @@ Update to follow
 
 ## Sprint Planning
 
-<a href="https://www.youtube.com/watch?v=CBP_OyXzHbw">Watch Sprint 1 Planning Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Recordings/Sprint%200%20Recordings/Sprint%201%20Planning.mp4">Download Video</a>
+<a href="https://www.youtube.com/watch?v=CBP_OyXzHbw">Watch Sprint 1 Planning Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/main/Recordings/Sprint%200%20Recordings/Sprint%201%20Planning.mp4">Download Video</a>
 
 ## Retrospectives
 
-<a href="https://www.youtube.com/watch?v=JIua3HTOoYA">Watch Retrospective Video for Sprint 0</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Recordings/Sprint%200%20Recordings/BorderlessAISprint%200%20Retrospective.mp4">Download Video</a>
+<a href="https://www.youtube.com/watch?v=JIua3HTOoYA">Watch Retrospective Video for Sprint 0</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/main/Recordings/Sprint%200%20Recordings/BorderlessAISprint%200%20Retrospective.mp4">Download Video</a>
 
 ## Programming Languages & Frameworks
 
