@@ -54,7 +54,7 @@ Update to follow
 ## Presentations
   Sprint 0
   <ul>
-    <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI">Watch Sprint 0 Presentation</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Recordings/Sprint%200%20Recordings/BorderlessAISprint%200%20Presentation.mp4">Download Video</a></li>
+    <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI">Watch Sprint 0 Presentation</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/main/Recordings/Sprint%200%20Recordings/BorderlessAISprint%200%20Presentation.mp4">Download Video</a></li>
     <li><a href="https://pdfupload.io/docs/96ab5833"> Download PDF</a> | <a href="https://www.dropbox.com/scl/fi/n8g25b7lkbi7eeyixnxno/BorderlessAIBorderlessAISprint-0.pptx?rlkey=ypbgatwgt3xf6pbxvu4bj0gmv&st=9hfg6hyc&dl=0">Download PPT slides</a></li>
     </li>
   </ul>
