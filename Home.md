@@ -3,7 +3,7 @@
 <p>
 <img src="https://github.com/htmw/2024F-borderless.ai/blob/main/Images/Logos/BorderlessAi.png?raw=true" width="200" height="200"><br>
 
-Team email: <a href="mailto:borderless.ai05@gmail.com"></a><a href="mailto:borderless.ai05@gmail.com">borderless.ai05@gmail.com</a> </p>
+Team email: <a href="mailto:borderlessai@googlegroups.com"></a><a href="mailto:borderlessai@googlegroups.com">borderlessai@googlegroups.com</a> </p>
 </p>
 
 ***
@@ -51,7 +51,11 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 # Project Design
 
-Update to follow
+## Initial Designs
+
+<p>
+<img src="https://github.com/htmw/2024F-borderless.ai/blob/main/Images/Project%20Design%20Pictures/Initial_Design/Initial_Design.png?raw=true" width="300" height="200"><br>
+</p>
 
 ***
 
@@ -164,14 +168,40 @@ Update to follow
 ### Sprint 0
   <ol>
     <li><a href="https://www.youtube.com/watch?v=t8DArffMdTI">Watch Deliverable 0 Presentation Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/main/Recordings/Sprint%200%20Recordings/BorderlessAISprint%200%20Presentation.mp4">Click here to download mp4 file</a><br> 1a.
-    <a href="https://pdfupload.io/docs/96ab5833"> View Deliverable 0 Presentation slides as PDF</a> <br> 1b.  <a href="https://www.dropbox.com/scl/fi/n8g25b7lkbi7eeyixnxno/BorderlessAIBorderlessAISprint-0.pptx?rlkey=ypbgatwgt3xf6pbxvu4bj0gmv&st=9hfg6hyc&dl=0">Download Deliverable 0 Presentation slides as PowerPoint</a></li>
+    <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/PowerPoint_Presentations/BorderlessAISprint%200.pdf"> View Deliverable 0 Presentation slides as PDF</a> <br> 1b.  <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/main/Documents/PowerPoint_Presentations/BorderlessAIBorderlessAISprint%200.pptx">Download Deliverable 0 Presentation slides as PowerPoint</a></li>
     </li>
   </ol>
+
+### Sprint 1
+  <ol>
+    <li><a href="to be added">Watch Deliverable 1 Presentation Video</a> | <a href="To be added">Click here to download mp4 file</a><br> 2a.
+    <a href="To be added"> View Deliverable 1 Presentation slides as PDF</a> <br> 2b.  <a href="To be added">Download Deliverable 1 Presentation slides as PowerPoint</a>  <br> 2c.  <a href="To be added">Watch Sprint 1 Demo</a> | <a href="To be added">Click here to download mp4 file</a> <br> 2d.  <a href="To be added">Sprint 1 Front-End Source Code </a> | <a href="To be added">Sprint 1 Back-End Source Code </a></li>
+    </li>
+  </ol>
+
+***
+
+## Sprint Burndown Charts and Completed Tasks
+
+### Sprint 1
+
+<ol>
+    <li><a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Burndown_Charts/Sprint_1_Burndown_Chart.png?raw=true">Sprint 1 Burndown Chart</a> | <a href="To be added">Sprint 1 Completed Tasks</a>
+    </li>
+</ol>
+
+***
 
 ## Sprint Planning
 ### Sprint 1
   <ol>
     <li><a href="https://www.youtube.com/watch?v=CBP_OyXzHbw">Watch Sprint 1 Planning Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/main/Recordings/Sprint%200%20Recordings/Sprint%201%20Planning.mp4">Click here to download mp4 file</a>
+    </li>
+  </ol>
+
+### Sprint 2
+  <ol>
+    <li><a href="To be added">Watch Sprint 2 Planning Video</a> | <a href="To be added">Click here to download mp4 file</a>
     </li>
   </ol>
 
@@ -185,8 +215,58 @@ Update to follow
     </li>
   </ol>
 
+### Sprint 1
+  <ol>
+    <li>
+<a href="To be added">Watch Sprint 1 Retrospective </a> | <a href="To be added">Click here to download mp4 file</a>
+    </li>
+  </ol>
+
 ***
 
 ## Team Working Agreement
 
-<a href="https://jade-lynna-6.tiiny.site/">Team Working Agreement as PDF</a> | <a href="https://jumpshare.com/s/q2JJcOqHF7OHlQ5j7Aof">Team Working Agreement as Word Document</a>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Team_Working_Agreement/Team%20Working%20Agreement.pdf">Team Working Agreement as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Team_Working_Agreement/Team%20Working%20Agreement.docx">Team Working Agreement as Word Document</a>
+
+***
+
+## Diagrams
+<p>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Architecture_Diagram.png?raw=true">Architecture Diagram</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Context_Diagram.png?raw=true">Conceptual Diagram</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Sequence_Diagram.png?raw=true">Sequence Diagram</a> <br>
+</p>
+
+***
+
+# Additional Project Artifacts
+
+## Product Personas 
+<p>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Personas/International%20Student.png?raw=true">International Student</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Personas/International%20Student%20Advisor.png?raw=true">International Student Advisor</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Personas/VP%20Of%20Office%20Of%20Global%20Services.png?raw=true">VP Of Office Of Global Services</a> <br>
+</p>
+
+***
+
+## User Stories
+
+### Sprint 1
+
+<p>
+<a href="To be Added">View User Stories Spreadsheet as PDF</a> | <a href="To be Added">View User Stories Spreadsheet as Excel Workbook</a> <br>
+
+</p>
+
+***
+
+## Application Test Cases
+
+### Sprint 1
+<p>
+<a href="To be Added">View Test Cases Spreadsheet as PDF</a> | <a href="To be Added">View Test Cases Spreadsheet as Excel Workbook</a> <br>
+
+</p>
+
+***
