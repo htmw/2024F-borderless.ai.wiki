@@ -175,7 +175,9 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 1
   <ol>
     <li><a href="to be added">Watch Deliverable 1 Presentation Video</a> | <a href="To be added">Click here to download mp4 file</a><br> 2a.
-    <a href="To be added"> View Deliverable 1 Presentation slides as PDF</a> <br> 2b.  <a href="To be added">Download Deliverable 1 Presentation slides as PowerPoint</a>  <br> 2c.  <a href="To be added">Watch Sprint 1 Demo</a> | <a href="To be added">Click here to download mp4 file</a> <br> 2d.  <a href="To be added">Sprint 1 Front-End Source Code </a> | <a href="To be added">Sprint 1 Back-End Source Code </a></li>
+    <a href="To be added"> View Deliverable 1 Presentation slides as PDF</a> <br> 2b.  
+<a href="To be added">Download Deliverable 1 Presentation slides as PowerPoint</a>  <br> 
+2c.  <a href="To be added">Watch Sprint 1 Demo</a> | <a href="To be added">Click here to download mp4 file</a> <br> 2d.  <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/src/ImmigrationAdvisorUI.js">Sprint 1 Front-End Source Code </a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/master/Main.py">Sprint 1 Back-End Source Code </a></li>
     </li>
   </ol>
 
@@ -186,7 +188,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 1
 
 <ol>
-    <li><a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Burndown_Charts/Sprint_1_Burndown_Chart.png?raw=true">Sprint 1 Burndown Chart</a> | <a href="To be added">Sprint 1 Completed Tasks</a>
+    <li><a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Burndown_Charts/Sprint_1_Burndown_Chart.png?raw=true">Sprint 1 Burndown Chart</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Completed_Tasks/Sprint_1_Completed_tasks.png?raw=true">Sprint 1 Completed Tasks</a>
     </li>
 </ol>
 
@@ -218,7 +220,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 1
   <ol>
     <li>
-<a href="To be added">Watch Sprint 1 Retrospective </a> | <a href="To be added">Click here to download mp4 file</a>
+<a href="To be added">Watch Sprint 1 Retrospective </a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/main/Videos/Recordings/Sprint_1_Recordings/BorderlessAi_Sprint_1_Retrospective.mp4">Click here to download mp4 file</a>
     </li>
   </ol>
 
@@ -255,7 +257,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 1
 
 <p>
-<a href="To be Added">View User Stories Spreadsheet as PDF</a> | <a href="To be Added">View User Stories Spreadsheet as Excel Workbook</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/User_Stories/User%20Stories.pdf">View User Stories Spreadsheet as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/User_Stories/User%20Stories.xlsx">View User Stories Spreadsheet as Excel Workbook</a> <br>
 
 </p>
 
