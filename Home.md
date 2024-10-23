@@ -188,9 +188,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 1
 
 <ol>
-    <li><a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Burndown_Charts/Sprint_1_Burndown_Chart.png?raw=true">Sprint 1 Burndown Chart</a> | <a href="
-![](https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Completed_Tasks/Sprint_1_Completed_tasks.png)
-">Sprint 1 Completed Tasks</a>
+    <li><a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Burndown_Charts/Sprint_1_Burndown_Chart.png?raw=true">Sprint 1 Burndown Chart</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Completed_Tasks/Sprint_1_Completed_tasks.png?raw=true">Sprint 1 Completed Tasks</a>
     </li>
 </ol>
 
