@@ -235,7 +235,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ## Diagrams
 <p>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Architecture_Diagram.png?raw=true">Architecture Diagram</a> <br>
-<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Context_Diagram.png?raw=true">Conceptual Diagram</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Context_Diagram.png?raw=true">Context Diagram</a> <br>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Sequence_Diagram.png?raw=true">Sequence Diagram</a> <br>
 </p>
 
