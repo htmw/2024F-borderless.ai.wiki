@@ -60,7 +60,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ## Final Designs
 
 <p>
-<img src="" width="300" height="200"><br>
+<img src="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Sprint%203%20Final%20Design.png?raw=true" width="300" height="200"><br>
 </p>
 
 ***
@@ -170,7 +170,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ***
 # Immigration AI Advisor Final Artifacts
 ##  Final MVP Demo
-<p> <a href="https://www.youtube.com/watch?v=aOqR8EZX98E">Watch MVP Demo Video</a> | <a href="">Download MVP Demo Video</a> <br>
+<p> <a href="https://www.youtube.com/watch?v=aOqR8EZX98E">Watch MVP Demo Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint%203%20Project%20Demo.mp4">Download MVP Demo Video</a> <br>
 
 </p>
 
@@ -178,19 +178,19 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 ###     User Manual
 
-<p> <a href="">  View User Manual as PDF</a> | <a href="">  Downlaod User Manual as Word Document</a> <br>
+<p> <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/BorderlessAi_USER_MANUAL.pdf">  View User Manual as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/BorderlessAi_USER_MANUAL.docx">  Downlaod User Manual as Word Document</a> <br>
 
 </p>
 
 ### Deployment Manual
  
-<p> <a href="">  View Deployment Manual as PDF</a> | <a href="">  Downlaod Deployment Manual as Word Document</a> <br>
+<p> <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Sprint%203%20AI%20Immigration%20Advisor%20Deployment%20Manual.pdf">  View Deployment Manual as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint%203%20AI%20Immigration%20Advisor%20Deployment%20Manual.docx">  Downlaod Deployment Manual as Word Document</a> <br>
 </p>
 
 ### Immigration AI Advisor Technical Paper
 
 <p>
-<a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Immigration%20AI%20Advisor_%20Personalized%20Immigration%20Assistance%20for%20International%20Students.docx.pdf">View Technical Paper as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Immigration%20AI%20Advisor_%20Personalized%20Immigration%20Assistance%20for%20International%20Students.docx">Download Technical Paper as Word Document</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Sprint%203%20Tech%20Paper%20BorderlessAI.docx.pdf">View Technical Paper as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint%203%20Tech%20Paper%20BorderlessAI.docx">Download Technical Paper as Word Document</a> <br>
 
 </p>
 
@@ -226,10 +226,10 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 ### Sprint 3
   <ol>
-    <li><a href="https://www.youtube.com/watch?v=u8cVTAfgYiw">Watch Deliverable 3 Presentation Video</a> | <a href="">Click here to download mp4 file</a><br> 4a.
-    <a href=""> View Deliverable 3 Presentation slides as PDF</a> <br> 4b.  
-<a href="">Download Deliverable 3 Presentation slides as PowerPoint</a>  <br> 
-4c.  <a href="https://www.youtube.com/watch?v=aOqR8EZX98E">Watch Sprint 3  MVP Demo</a> | <a href="">Click here to download mp4 file</a> <br> 4d.  <a href="https://github.com/htmw/2024F-borderless.ai/blob/master/sandbox.py">Sprint 3 MVP Source Code </a>
+    <li><a href="https://www.youtube.com/watch?v=u8cVTAfgYiw">Watch Deliverable 3 Presentation Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint%203%20Presentation.mp4">Click here to download mp4 file</a><br> 4a.
+    <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Sprint%203%20Presentation-2.pdf"> View Deliverable 3 Presentation slides as PDF</a> <br> 4b.  
+<a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint%203%20Presentation-2.pptx">Download Deliverable 3 Presentation slides as PowerPoint</a>  <br> 
+4c.  <a href="https://www.youtube.com/watch?v=aOqR8EZX98E">Watch Sprint 3  MVP Demo</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint%203%20Project%20Demo.mp4">Click here to download mp4 file</a> <br> 4d.  <a href="https://github.com/htmw/2024F-borderless.ai/blob/master/sandbox.py">Sprint 3 MVP Source Code </a>
     </li>
   </ol>
 
@@ -255,7 +255,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 3
 
 <ol>
-    <li><a href="">Sprint 3 Burndown Chart</a> | <a href="">Sprint 3 Completed Tasks</a>
+    <li><a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/SPRINT%203%20BURNDOWN%20CHART.png?raw=true">Sprint 3 Burndown Chart</a> | <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/SPRINT%203%20COMPLETED%20TASKS.png?raw=true">Sprint 3 Completed Tasks</a>
     </li>
 </ol>
 
@@ -308,7 +308,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 3
   <ol>
     <li>
-<a href="https://www.youtube.com/watch?v=uatnL0j8tSk">Watch Sprint 3 Retrospective </a> | <a href="">Click here to download mp4 file</a>
+<a href="https://www.youtube.com/watch?v=uatnL0j8tSk">Watch Sprint 3 Retrospective </a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint3%20Retrospective.mp4">Click here to download mp4 file</a>
     </li>
   </ol>
 
@@ -325,7 +325,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Architecture%20Diagram.png?raw=true">Architecture Diagram</a> <br>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Context_Diagram.png?raw=true">Context Diagram</a> <br>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Sequence_Diagram.png?raw=true">Sequence Diagram</a> <br>
-<a href="">E-R Diagram</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/E-R%20Diagram.png?raw=true">E-R Diagram</a> <br>
 </p>
 
 ***
@@ -360,7 +360,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 3
 
 <p>
-<a href="">View User Stories Spreadsheet as PDF</a> | <a href="">View User Stories Spreadsheet as Excel Workbook</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Sprint%203User%20Stories.pdf">View User Stories Spreadsheet as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint%203%20User%20Stories.xlsx">View User Stories Spreadsheet as Excel Workbook</a> <br>
 
 </p>
 
