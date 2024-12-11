@@ -382,7 +382,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 ### Sprint 3
 <p>
-<a href="">View Test Cases Spreadsheet as PDF</a> | <a href="">View Test Cases Spreadsheet as Excel Workbook</a> <br>
+<a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Sprint_3_Test_Cases.pdf">View Test Cases Spreadsheet as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint_3_Test_Cases.xlsx">View Test Cases Spreadsheet as Excel Workbook</a> <br>
 
 </p>
 
