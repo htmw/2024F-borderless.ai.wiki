@@ -57,6 +57,12 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 <img src="https://github.com/htmw/2024F-borderless.ai/blob/main/Images/Project%20Design%20Pictures/Initial_Design/Initial_Design.png?raw=true" width="300" height="200"><br>
 </p>
 
+## Final Designs
+
+<p>
+<img src="" width="300" height="200"><br>
+</p>
+
 ***
 
 # Languages and Tools
@@ -163,8 +169,31 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 ***
 # Immigration AI Advisor Final Artifacts
+##  Final MVP Demo
+<p> <a href="">Watch MVP Demo Video</a> | <a href="">Download MVP Demo Video</a> <br>
+
+</p>
+
 ##       Application Manuals
+
+###     User Manual
+
+<p> <a href="">  View User Manual as PDF</a> | <a href="">  Downlaod User Manual as Word Document</a> <br>
+
+</p>
+
+### Deployment Manual
+ 
+<p> <a href="">  View Deployment Manual as PDF</a> | <a href="">  Downlaod Deployment Manual as Word Document</a> <br>
+</p>
+
+###  API Documentation
+
+<p> <a href="">  View API Documentation as PDF</a> | <a href="">  Downlaod API Documentation as Word Document</a> <br>
+</p>
+
 ### Immigration AI Advisor Technical Paper
+
 <p>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Immigration%20AI%20Advisor_%20Personalized%20Immigration%20Assistance%20for%20International%20Students.docx.pdf">View Technical Paper as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Immigration%20AI%20Advisor_%20Personalized%20Immigration%20Assistance%20for%20International%20Students.docx">Download Technical Paper as Word Document</a> <br>
 
@@ -200,6 +229,15 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
     </li>
   </ol>
 
+### Sprint 3
+  <ol>
+    <li><a href="">Watch Deliverable 3 Presentation Video</a> | <a href="">Click here to download mp4 file</a><br> 4a.
+    <a href=""> View Deliverable 3 Presentation slides as PDF</a> <br> 4b.  
+<a href="">Download Deliverable 3 Presentation slides as PowerPoint</a>  <br> 
+4c.  <a href="">Watch Sprint 3  MVP Demo</a> | <a href="">Click here to download mp4 file</a> <br> 4d.  <a href="">Sprint 3 MVP Source Code </a>
+    </li>
+  </ol>
+
 
 ***
 
@@ -219,6 +257,14 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
     </li>
 </ol>
 
+### Sprint 3
+
+<ol>
+    <li><a href="">Sprint 3 Burndown Chart</a> | <a href="">Sprint 3 Completed Tasks</a>
+    </li>
+</ol>
+
+
 ***
 
 ## Sprint Planning
@@ -236,7 +282,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 ### Sprint 3
   <ol>
-    <li><a href="https://youtu.be/Kk9Fcypp5KQ?si=3Xvr2EQoD4SoIB8Y">Watch Sprint 3 Planning Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/BorderlessAi_Sprint_3_Planning.mp4">Click here to download mp4 file</a>
+    <li><a href="">Watch Sprint 3 Planning Video</a> | <a href="">Click here to download mp4 file</a>
     </li>
   </ol>
 
@@ -264,6 +310,13 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
     </li>
   </ol>
 
+### Sprint 3
+  <ol>
+    <li>
+<a href="">Watch Sprint 3 Retrospective </a> | <a href="">Click here to download mp4 file</a>
+    </li>
+  </ol>
+
 ***
 
 ## Team Working Agreement
@@ -277,6 +330,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Architecture%20Diagram.png?raw=true">Architecture Diagram</a> <br>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Context_Diagram.png?raw=true">Context Diagram</a> <br>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/main/Documents/Diagrams/Sequence_Diagram.png?raw=true">Sequence Diagram</a> <br>
+<a href="">E-R Diagram</a> <br>
 </p>
 
 ***
@@ -308,6 +362,13 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 </p>
 
+### Sprint 3
+
+<p>
+<a href="">View User Stories Spreadsheet as PDF</a> | <a href="">View User Stories Spreadsheet as Excel Workbook</a> <br>
+
+</p>
+
 ***
 
 ## Application Test Cases
@@ -321,6 +382,12 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 2
 <p>
 <a href="https://github.com/htmw/2024F-borderless.ai/blob/santhosh/Sprint%202%20Test%20Cases.pdf">View Test Cases Spreadsheet as PDF</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/Sprint_2_Test_Cases.xlsx">View Test Cases Spreadsheet as Excel Workbook</a> <br>
+
+</p>
+
+### Sprint 3
+<p>
+<a href="">View Test Cases Spreadsheet as PDF</a> | <a href="">View Test Cases Spreadsheet as Excel Workbook</a> <br>
 
 </p>
 
