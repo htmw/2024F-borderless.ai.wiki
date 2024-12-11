@@ -170,7 +170,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ***
 # Immigration AI Advisor Final Artifacts
 ##  Final MVP Demo
-<p> <a href="">Watch MVP Demo Video</a> | <a href="">Download MVP Demo Video</a> <br>
+<p> <a href="https://www.youtube.com/watch?v=aOqR8EZX98E">Watch MVP Demo Video</a> | <a href="">Download MVP Demo Video</a> <br>
 
 </p>
 
@@ -185,11 +185,6 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Deployment Manual
  
 <p> <a href="">  View Deployment Manual as PDF</a> | <a href="">  Downlaod Deployment Manual as Word Document</a> <br>
-</p>
-
-###  API Documentation
-
-<p> <a href="">  View API Documentation as PDF</a> | <a href="">  Downlaod API Documentation as Word Document</a> <br>
 </p>
 
 ### Immigration AI Advisor Technical Paper
@@ -231,10 +226,10 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 ### Sprint 3
   <ol>
-    <li><a href="">Watch Deliverable 3 Presentation Video</a> | <a href="">Click here to download mp4 file</a><br> 4a.
+    <li><a href="https://www.youtube.com/watch?v=u8cVTAfgYiw">Watch Deliverable 3 Presentation Video</a> | <a href="">Click here to download mp4 file</a><br> 4a.
     <a href=""> View Deliverable 3 Presentation slides as PDF</a> <br> 4b.  
 <a href="">Download Deliverable 3 Presentation slides as PowerPoint</a>  <br> 
-4c.  <a href="">Watch Sprint 3  MVP Demo</a> | <a href="">Click here to download mp4 file</a> <br> 4d.  <a href="">Sprint 3 MVP Source Code </a>
+4c.  <a href="https://www.youtube.com/watch?v=aOqR8EZX98E">Watch Sprint 3  MVP Demo</a> | <a href="">Click here to download mp4 file</a> <br> 4d.  <a href="https://github.com/htmw/2024F-borderless.ai/blob/master/sandbox.py">Sprint 3 MVP Source Code </a>
     </li>
   </ol>
 
@@ -282,7 +277,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 
 ### Sprint 3
   <ol>
-    <li><a href="">Watch Sprint 3 Planning Video</a> | <a href="">Click here to download mp4 file</a>
+    <li><a href="https://www.youtube.com/watch?v=Kk9Fcypp5KQ">Watch Sprint 3 Planning Video</a> | <a href="https://github.com/htmw/2024F-borderless.ai/raw/refs/heads/santhosh/BorderlessAi_Sprint_3_Planning.mp4">Click here to download mp4 file</a>
     </li>
   </ol>
 
@@ -313,7 +308,7 @@ This AI Immigration Advisor project aims to provide quick and reliable answers t
 ### Sprint 3
   <ol>
     <li>
-<a href="">Watch Sprint 3 Retrospective </a> | <a href="">Click here to download mp4 file</a>
+<a href="https://www.youtube.com/watch?v=uatnL0j8tSk">Watch Sprint 3 Retrospective </a> | <a href="">Click here to download mp4 file</a>
     </li>
   </ol>
 
